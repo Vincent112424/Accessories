@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(228, 223, 223);
+    background-image: url("#");
+    background-repeat: no-repeat;
+    background-position: right bottom; /* aligns it to top-right corner */
+    background-size: 700px;         /* adjust size */
+    padding-top: 70px; /* Prevent content from going under fixed navbar */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo img {
+    height: 50px; 
+}
+
+.logo span {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.nav-links a:hover {
+    background-color: #575757;
+    border-radius: 5px;
+}
+
+.shop-header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    margin-top: 20px;  
+    margin-left: 60px;
+    margin-right: 60px; 
+}
+
+/* Style only the Shop title */
+.shop-header p {
+    font-size: 30px;
+    font-weight: bolder;
+    font-style: italic;
+    color: rgb(113, 36, 36);
+    -webkit-text-stroke: 2px black; /* border around text */
+    text-stroke: 2px black; /* fallback */
+}
+
+
+.history-container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: rgb(113, 36, 36);
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: gray;
+}
+
+.actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid rgb(113, 36, 36);
+  border-radius: 8px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: rgb(113, 36, 36);
+  color: white;
+}
+
+.actions {
+  text-align: center;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 3px solid rgb(113, 36, 36);;
+  border-radius: 8px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: rgb(113, 36, 36);;
+  color: white;
+}
+
+.btn-danger {
+  padding: 10px 20px;
+  border: 3px solid rgb(113, 36, 36);;
+  border-radius: 8px;
+  background: transparent;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-danger:hover {
+  background: rgb(113, 36, 36);;
+  color: white;
+}

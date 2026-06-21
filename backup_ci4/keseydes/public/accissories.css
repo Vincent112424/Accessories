@@ -1,0 +1,229 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(228, 223, 223);
+    background-image: url("#");
+    background-repeat: no-repeat;
+    background-position: right bottom; /* aligns it to top-right corner */
+    background-size: 700px;         /* adjust size */
+    padding-top: 70px; /* Prevent content from going under fixed navbar */
+}
+
+
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo img {
+    height: 50px; 
+}
+
+.logo span {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.nav-links a:hover {
+    background-color: #575757;
+    border-radius: 5px;
+}
+
+.shop-header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    margin-top: 20px;  
+    margin-left: 60px;
+    margin-right: 60px; 
+}
+
+/* Style only the Shop title */
+.shop-header p {
+    font-size: 30px;
+    font-weight: bolder;
+    font-style: italic;
+    color: rgb(113, 36, 36);
+    -webkit-text-stroke: 2px black; /* border around text */
+    text-stroke: 2px black; /* fallback */
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input[type="text"] {
+    padding: 10px 15px;
+    width: 450px;
+    border: none;
+    border-radius: 6px 0 0 6px;
+    outline: none;
+    font-size: 18px;
+    color: black; /* make sure input text stays normal */
+}
+
+.search-bar button {
+    padding: 10px 5px;
+    border: none;
+    background-color: rgb(113, 36, 36);
+    color: white;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.search-bar button:hover {
+    background-color: #333;
+}
+
+
+
+
+.menu {
+    width: 100%;
+    padding: 70px 0;
+}
+
+.menu h1 {
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.menu h1 span {
+    color: #3F2305;
+    margin-left: 15px;
+    font-family: mv boli;
+}
+
+.menu h1 span::after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background: #DFD7BF;
+    display: block;
+    position: relative;
+    bottom: 15px;
+}
+
+/* Container for two-column layout */
+.menu .menu_box {
+    width: 95%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 20px; /* Space between columns and rows */
+}
+
+/* Make each product card look like a horizontal list item */
+.menu .menu_box .menu_card {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    background: white;
+    margin-bottom: 0; /* Remove since grid gap handles spacing */
+}
+
+/* Image section on the left - smaller for two-column layout */
+.menu .menu_box .menu_card .menu_image {
+    width: 120px; /* Reduced from 200px */
+    height: 120px; /* Reduced from 200px */
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.menu .menu_box .menu_card .menu_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Product info on the right */
+.menu .menu_box .menu_card .menu_info {
+    flex: 1;
+    padding-left: 15px; /* Reduced from 20px */
+}
+
+.menu .menu_box .menu_card .menu_info h2 {
+    text-align: left;
+    margin: 0 0 10px 0;
+    font-size: 1.2em; /* Slightly smaller for better fit */
+}
+
+.menu .menu_box .menu_card .menu_info p {
+    text-align: left;
+    margin: 5px 0;
+    font-size: 0.9em; /* Slightly smaller text */
+}
+
+.menu .menu_box .menu_card .menu_info h3 {
+    text-align: left;
+    margin-top: 10px;
+    font-size: 1.1em; /* Slightly smaller price text */
+}
+
+/* Responsive: Single column on mobile devices */
+@media (max-width: 768px) {
+    .menu .menu_box {
+        grid-template-columns: 1fr; /* Single column on mobile */
+        gap: 15px;
+    }
+    
+    .menu .menu_box .menu_card .menu_image {
+        width: 150px; /* Larger images on mobile since there's more space */
+        height: 150px;
+    }
+    
+    .menu .menu_box .menu_card .menu_info {
+        padding-left: 20px;
+    }
+    
+    .menu .menu_box .menu_card .menu_info h2 {
+        font-size: 1.3em;
+    }
+    
+    .menu .menu_box .menu_card .menu_info p {
+        font-size: 1em;
+    }
+    
+    .menu .menu_box .menu_card .menu_info h3 {
+        font-size: 1.2em;
+    }
+}

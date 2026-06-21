@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding-top: 70px;
+    background: #f5f7fb;
+}
+
+.pc-parts-page {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.pc-parts-card {
+    width: 100%;
+    max-width: 360px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.12);
+    padding: 26px 24px 18px;
+    text-align: center;
+}
+
+.pc-parts-card h1 {
+    margin: 0 0 12px;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.pc-parts-divider {
+    height: 1px;
+    background: #111827;
+    opacity: 0.8;
+    margin: 0 auto 18px;
+    width: 80%;
+}
+
+.pc-parts-links {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.pc-parts-links a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.pc-parts-links a:hover {
+    text-decoration: underline;
+}
